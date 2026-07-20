@@ -1,0 +1,252 @@
+trade_id,trade_date,asset_class,desk,currency,notional,dr_cr
+TRD00001,2026-07-15,Equities,Cash Equities,GBP,2119336.16,Dr
+TRD00002,2026-07-18,Equities,Structured Products,USD,5039661.73,Dr
+TRD00003,2026-06-25,Equities,Rates,EUR,4320252.18,Dr
+TRD00004,2026-07-12,Fixed Income,Structured Products,INR,1912723.26,Cr
+TRD00005,2026-07-20,Derivatives - Options,Cash Equities,EUR,5949277.89,Cr
+TRD00006,2026-07-03,Fixed Income,Rates,GBP,913676.84,Cr
+TRD00007,2026-06-28,Bank Loans - Par,Loan Servicing,GBP,6870233.91,Cr
+TRD00008,2026-07-12,Equities,Credit Trading,USD,4714743.33,Cr
+TRD00009,2026-07-13,Fixed Income,Cash Equities,USD,5637675.04,Cr
+TRD00010,2026-06-27,Derivatives - Options,Rates,USD,3262066.6,Cr
+TRD00011,2026-07-15,Derivatives - Options,Loan Servicing,EUR,3178029.17,Dr
+TRD00012,2026-07-16,Bank Loans - Par,Cash Equities,EUR,4563481.96,Dr
+TRD00013,2026-06-30,Bank Loans - Distressed,Credit Trading,GBP,8411472.31,Dr
+TRD00014,2026-07-16,Bank Loans - Par,Cash Equities,EUR,6994231.92,Cr
+TRD00015,2026-07-07,Bank Loans - Par,Cash Equities,EUR,7766000.25,Cr
+TRD00016,2026-07-01,Derivatives - Swaps,Credit Trading,INR,7525572.65,Cr
+TRD00017,2026-06-29,Bank Loans - Par,Rates,EUR,6345156.9,Cr
+TRD00018,2026-07-18,Bank Loans - Trade Claims,Credit Trading,INR,3108869.95,Dr
+TRD00019,2026-07-11,Bank Loans - Distressed,Cash Equities,USD,7326319.59,Dr
+TRD00020,2026-07-15,Fixed Income,Credit Trading,USD,3301283.78,Cr
+TRD00021,2026-07-11,Bank Loans - Par,Structured Products,USD,5798394.82,Dr
+TRD00022,2026-07-16,Bank Loans - Trade Claims,Loan Servicing,GBP,992615.87,Cr
+TRD00023,2026-06-30,Bank Loans - Distressed,Cash Equities,GBP,8262454.44,Cr
+TRD00024,2026-07-11,Equities,Loan Servicing,EUR,1341491.82,Dr
+TRD00025,2026-07-12,Derivatives - Options,Structured Products,USD,5111081.74,Cr
+TRD00026,2026-06-25,Equities,Loan Servicing,GBP,2073372.02,Dr
+TRD00027,2026-07-13,Equities,Cash Equities,INR,6945396.49,Dr
+TRD00028,2026-06-29,Derivatives - Swaps,Credit Trading,EUR,2289728.51,Cr
+TRD00029,2026-07-01,Bank Loans - Trade Claims,Rates,GBP,3421484.93,Cr
+TRD00030,2026-07-09,Bank Loans - Trade Claims,Credit Trading,USD,2144802.44,Dr
+TRD00031,2026-07-05,Equities,Structured Products,EUR,5022318.97,Dr
+TRD00032,2026-06-27,Derivatives - Swaps,Cash Equities,EUR,619532.77,Dr
+TRD00033,2026-07-05,Equities,Structured Products,EUR,2403132.88,Cr
+TRD00034,2026-07-01,Bank Loans - Trade Claims,Rates,INR,2103326.7,Cr
+TRD00035,2026-07-20,Bank Loans - Distressed,Rates,USD,869065.38,Cr
+TRD00036,2026-07-06,Bank Loans - Distressed,Credit Trading,INR,7349420.52,Dr
+TRD00037,2026-07-16,Derivatives - Swaps,Cash Equities,USD,3452149.83,Cr
+TRD00038,2026-07-20,Derivatives - Options,Cash Equities,EUR,1668936.11,Cr
+TRD00039,2026-06-29,Bank Loans - Distressed,Rates,GBP,3959207.18,Dr
+TRD00040,2026-07-09,Derivatives - Options,Structured Products,USD,477471.38,Dr
+TRD00041,2026-06-27,Derivatives - Options,Rates,EUR,3484198.79,Cr
+TRD00043,2026-07-07,Bank Loans - Par,Credit Trading,GBP,3624413.26,Cr
+TRD00044,2026-06-29,Fixed Income,Loan Servicing,EUR,8235594.13,Dr
+TRD00045,2026-07-18,Bank Loans - Par,Cash Equities,USD,4986300.67,Dr
+TRD00046,2026-06-26,Bank Loans - Trade Claims,Cash Equities,EUR,629005.26,Dr
+TRD00047,2026-07-16,Derivatives - Options,Rates,INR,1063041.89,Dr
+TRD00048,2026-07-13,Bank Loans - Trade Claims,Cash Equities,USD,3592450.53,Cr
+TRD00049,2026-07-03,Fixed Income,Loan Servicing,EUR,2294442.63,Dr
+TRD00050,2026-07-16,Derivatives - Swaps,Loan Servicing,INR,2772112.53,Dr
+TRD00051,2026-06-25,Bank Loans - Distressed,Structured Products,USD,669053.09,Dr
+TRD00052,2026-07-11,Bank Loans - Par,Rates,GBP,7493302.27,Dr
+TRD00053,2026-07-06,Bank Loans - Par,Rates,INR,7095144.87,Cr
+TRD00054,2026-07-14,Derivatives - Options,Structured Products,USD,5693444.07,Cr
+TRD00055,2026-07-16,Equities,Rates,GBP,1025372.27,Dr
+TRD00056,2026-07-18,Bank Loans - Trade Claims,Rates,GBP,2430840.49,Dr
+TRD00057,2026-07-17,Bank Loans - Par,Rates,GBP,4320706.54,Cr
+TRD00058,2026-06-26,Equities,Credit Trading,GBP,422533.14,Cr
+TRD00059,2026-07-19,Fixed Income,Loan Servicing,EUR,6313401.18,Cr
+TRD00060,2026-07-14,Equities,Cash Equities,USD,8035680.43,Dr
+TRD00061,2026-07-12,Equities,Loan Servicing,EUR,3681697.72,Cr
+TRD00063,2026-07-16,Equities,Loan Servicing,INR,8278922.84,Dr
+TRD00064,2026-07-02,Derivatives - Options,Rates,EUR,7497966.93,Dr
+TRD00065,2026-06-30,Derivatives - Swaps,Loan Servicing,INR,6828886.92,Dr
+TRD00066,2026-07-03,Fixed Income,Cash Equities,INR,7419809.32,Cr
+TRD00067,2026-07-02,Fixed Income,Credit Trading,GBP,2628862.83,Dr
+TRD00068,2026-07-02,Equities,Rates,INR,2823813.49,Dr
+TRD00069,2026-07-19,Bank Loans - Par,Loan Servicing,INR,5791928.1,Cr
+TRD00070,2026-06-25,Equities,Loan Servicing,EUR,4955983.25,Cr
+TRD00071,2026-06-26,Equities,Structured Products,INR,2971056.09,Cr
+TRD00072,2026-07-08,Bank Loans - Trade Claims,Structured Products,USD,3304901.41,Dr
+TRD00073,2026-07-06,Equities,Credit Trading,USD,4443326.95,Dr
+TRD00074,2026-07-06,Bank Loans - Distressed,Cash Equities,GBP,5315663.21,Dr
+TRD00075,2026-07-18,Bank Loans - Par,Structured Products,GBP,5685245.04,Cr
+TRD00076,2026-07-07,Derivatives - Swaps,Loan Servicing,EUR,1671048.79,Cr
+TRD00077,2026-07-16,Derivatives - Swaps,Rates,GBP,3481335.18,Dr
+TRD00078,2026-07-04,Bank Loans - Par,Rates,INR,6689662.09,Cr
+TRD00079,2026-07-09,Bank Loans - Distressed,Credit Trading,EUR,4369420.27,Dr
+TRD00080,2026-07-16,Equities,Loan Servicing,GBP,839121.84,Dr
+TRD00081,2026-07-16,Bank Loans - Par,Rates,EUR,1295140.98,Dr
+TRD00082,2026-07-02,Bank Loans - Distressed,Structured Products,USD,3898266.62,Dr
+TRD00083,2026-07-17,Derivatives - Swaps,Credit Trading,INR,3427066.69,Dr
+TRD00085,2026-06-30,Derivatives - Options,Structured Products,INR,489931.75,Dr
+TRD00086,2026-06-28,Bank Loans - Distressed,Rates,INR,5691031.84,Cr
+TRD00087,2026-07-19,Bank Loans - Distressed,Structured Products,INR,7068309.48,Cr
+TRD00088,2026-06-30,Derivatives - Swaps,Credit Trading,INR,2240168.58,Dr
+TRD00089,2026-07-15,Bank Loans - Par,Structured Products,INR,5346024.29,Cr
+TRD00090,2026-07-09,Equities,Loan Servicing,EUR,2345992.65,Cr
+TRD00091,2026-07-12,Equities,Rates,EUR,2004159.5,Dr
+TRD00092,2026-07-17,Fixed Income,Cash Equities,INR,3494214.67,Cr
+TRD00093,2026-07-08,Equities,Rates,INR,3341079.07,Dr
+TRD00094,2026-07-19,Bank Loans - Trade Claims,Credit Trading,INR,99821.91,Cr
+TRD00095,2026-07-06,Derivatives - Options,Credit Trading,INR,4597963.8,Dr
+TRD00096,2026-07-10,Fixed Income,Loan Servicing,INR,4153674.85,Cr
+TRD00097,2026-07-05,Derivatives - Swaps,Credit Trading,EUR,7152272.85,Dr
+TRD00098,2026-07-14,Bank Loans - Trade Claims,Cash Equities,INR,5051493.95,Dr
+TRD00099,2026-06-27,Derivatives - Swaps,Credit Trading,EUR,7374893.95,Dr
+TRD00100,2026-06-26,Bank Loans - Par,Credit Trading,GBP,1838529.4,Cr
+TRD00101,2026-07-05,Derivatives - Options,Credit Trading,GBP,6404483.01,Cr
+TRD00102,2026-07-03,Derivatives - Options,Cash Equities,INR,213788.78,Dr
+TRD00103,2026-07-06,Fixed Income,Cash Equities,USD,6423270.57,Dr
+TRD00104,2026-07-01,Derivatives - Options,Cash Equities,EUR,2065704.76,Cr
+TRD00105,2026-07-16,Equities,Structured Products,EUR,3979537.16,Cr
+TRD00107,2026-07-04,Equities,Structured Products,USD,7899096.57,Cr
+TRD00108,2026-07-07,Derivatives - Swaps,Rates,USD,5053226.93,Cr
+TRD00109,2026-06-28,Derivatives - Swaps,Loan Servicing,USD,6778119.98,Dr
+TRD00110,2026-07-06,Bank Loans - Trade Claims,Credit Trading,GBP,632684.42,Cr
+TRD00111,2026-06-25,Derivatives - Options,Credit Trading,INR,941803.46,Cr
+TRD00112,2026-07-15,Derivatives - Options,Credit Trading,EUR,3729866.38,Cr
+TRD00113,2026-07-14,Derivatives - Options,Structured Products,INR,3978183.37,Cr
+TRD00114,2026-07-05,Derivatives - Options,Rates,USD,2406943.71,Cr
+TRD00115,2026-07-02,Derivatives - Options,Credit Trading,INR,2990868.68,Cr
+TRD00116,2026-07-05,Fixed Income,Credit Trading,EUR,3048270.96,Cr
+TRD00117,2026-07-05,Bank Loans - Par,Structured Products,GBP,4746434.19,Dr
+TRD00118,2026-06-27,Fixed Income,Credit Trading,INR,4741238.99,Dr
+TRD00119,2026-07-17,Bank Loans - Distressed,Credit Trading,INR,6781177.63,Dr
+TRD00120,2026-07-04,Fixed Income,Credit Trading,EUR,2637440.95,Cr
+TRD00121,2026-07-10,Bank Loans - Trade Claims,Structured Products,GBP,3645507.22,Dr
+TRD00122,2026-07-06,Derivatives - Swaps,Credit Trading,GBP,2640964.28,Dr
+TRD00123,2026-06-28,Derivatives - Swaps,Rates,GBP,1060237.56,Dr
+TRD00124,2026-07-01,Fixed Income,Credit Trading,GBP,6172743.26,Cr
+TRD00125,2026-06-28,Derivatives - Options,Rates,GBP,1972232.73,Dr
+TRD00126,2026-07-04,Equities,Structured Products,EUR,2367930.71,Dr
+TRD00127,2026-07-12,Bank Loans - Par,Rates,INR,916865.62,Dr
+TRD00128,2026-07-13,Bank Loans - Par,Credit Trading,INR,3771961.34,Dr
+TRD00129,2026-06-26,Bank Loans - Par,Credit Trading,USD,7245270.27,Cr
+TRD00130,2026-07-10,Equities,Structured Products,USD,1332093.21,Cr
+TRD00131,2026-06-27,Fixed Income,Cash Equities,INR,5173384.15,Dr
+TRD00132,2026-07-19,Bank Loans - Trade Claims,Credit Trading,INR,7726861.99,Cr
+TRD00133,2026-07-13,Bank Loans - Distressed,Loan Servicing,USD,5201381.21,Dr
+TRD00134,2026-07-19,Fixed Income,Rates,GBP,5630617.76,Dr
+TRD00135,2026-07-02,Fixed Income,Structured Products,USD,1372700.6,Cr
+TRD00136,2026-07-11,Derivatives - Swaps,Structured Products,INR,2511140.99,Dr
+TRD00137,2026-07-04,Derivatives - Swaps,Loan Servicing,INR,651468.97,Cr
+TRD00138,2026-07-03,Derivatives - Options,Structured Products,EUR,3642424.26,Dr
+TRD00139,2026-07-15,Fixed Income,Loan Servicing,EUR,653413.12,Dr
+TRD00140,2026-07-20,Bank Loans - Par,Structured Products,GBP,3760846.64,Cr
+TRD00141,2026-07-17,Bank Loans - Par,Credit Trading,GBP,4278989.9,Cr
+TRD00142,2026-07-09,Equities,Structured Products,USD,7565623.41,Cr
+TRD00143,2026-07-14,Bank Loans - Par,Cash Equities,USD,1984411.31,Dr
+TRD00144,2026-07-19,Derivatives - Swaps,Loan Servicing,USD,6498271.09,Dr
+TRD00145,2026-07-10,Bank Loans - Trade Claims,Credit Trading,GBP,1583583.29,Cr
+TRD00146,2026-07-15,Derivatives - Options,Credit Trading,USD,4021587.84,Cr
+TRD00148,2026-07-04,Derivatives - Swaps,Credit Trading,USD,3893278.93,Cr
+TRD00149,2026-07-03,Bank Loans - Par,Cash Equities,INR,7358494.44,Dr
+TRD00150,2026-07-16,Derivatives - Options,Structured Products,INR,3541941.97,Dr
+TRD00151,2026-07-11,Bank Loans - Par,Structured Products,INR,5334703.87,Dr
+TRD00152,2026-07-01,Bank Loans - Par,Structured Products,EUR,7888834.83,Cr
+TRD00153,2026-07-17,Bank Loans - Distressed,Cash Equities,USD,8273090.59,Dr
+TRD00154,2026-07-17,Fixed Income,Loan Servicing,USD,4716524.41,Dr
+TRD00155,2026-07-02,Derivatives - Options,Cash Equities,INR,8052663.27,Dr
+TRD00156,2026-07-10,Derivatives - Swaps,Loan Servicing,GBP,3560893.4,Cr
+TRD00157,2026-07-10,Fixed Income,Credit Trading,EUR,3365774.39,Dr
+TRD00158,2026-06-27,Bank Loans - Par,Credit Trading,GBP,7944398.93,Cr
+TRD00159,2026-06-25,Bank Loans - Par,Loan Servicing,INR,7361452.03,Cr
+TRD00160,2026-07-12,Bank Loans - Distressed,Loan Servicing,GBP,4713702.17,Cr
+TRD00161,2026-07-09,Bank Loans - Par,Rates,EUR,4881690.07,Dr
+TRD00162,2026-07-19,Bank Loans - Distressed,Cash Equities,GBP,6342758.53,Cr
+TRD00163,2026-07-07,Derivatives - Swaps,Rates,INR,8202766.5,Dr
+TRD00164,2026-07-11,Bank Loans - Trade Claims,Loan Servicing,USD,7436908.66,Cr
+TRD00165,2026-06-28,Bank Loans - Trade Claims,Credit Trading,USD,6154650.34,Cr
+TRD00166,2026-07-15,Fixed Income,Cash Equities,INR,6653888.71,Cr
+TRD00167,2026-07-05,Bank Loans - Trade Claims,Credit Trading,USD,7247416.72,Cr
+TRD00168,2026-07-05,Derivatives - Swaps,Credit Trading,USD,5267532.45,Dr
+TRD00169,2026-07-15,Derivatives - Swaps,Loan Servicing,EUR,6360175.8,Cr
+TRD00170,2026-06-28,Derivatives - Options,Cash Equities,INR,1455782.45,Cr
+TRD00171,2026-06-25,Equities,Loan Servicing,USD,2528957.71,Cr
+TRD00172,2026-07-08,Fixed Income,Rates,INR,4832092.12,Dr
+TRD00173,2026-06-30,Fixed Income,Cash Equities,INR,5286552.61,Dr
+TRD00174,2026-07-10,Bank Loans - Trade Claims,Rates,EUR,3934738.44,Cr
+TRD00175,2026-07-09,Bank Loans - Par,Cash Equities,INR,7665219.63,Dr
+TRD00176,2026-06-27,Bank Loans - Distressed,Loan Servicing,GBP,5449032.03,Cr
+TRD00177,2026-07-17,Bank Loans - Par,Credit Trading,GBP,1733383.64,Cr
+TRD00178,2026-07-10,Equities,Rates,INR,4882746.75,Cr
+TRD00179,2026-07-17,Bank Loans - Par,Cash Equities,INR,2369359.21,Dr
+TRD00180,2026-07-14,Derivatives - Swaps,Credit Trading,GBP,6605011.28,Dr
+TRD00181,2026-07-14,Derivatives - Options,Loan Servicing,EUR,5429421.07,Cr
+TRD00182,2026-07-16,Derivatives - Options,Rates,USD,7683761.3,Dr
+TRD00183,2026-07-04,Derivatives - Options,Credit Trading,USD,4947398.66,Dr
+TRD00184,2026-06-27,Bank Loans - Par,Loan Servicing,INR,1534158.6,Dr
+TRD00185,2026-07-22,Bank Loans - Trade Claims,Loan Servicing,GBP,7067493.64,Cr
+TRD00186,2026-07-10,Derivatives - Options,Loan Servicing,GBP,6845764.95,Cr
+TRD00187,2026-06-27,Fixed Income,Rates,INR,8223429.36,Cr
+TRD00188,2026-06-27,Derivatives - Options,Credit Trading,USD,2284674.99,Dr
+TRD00189,2026-07-09,Bank Loans - Par,Loan Servicing,INR,6999426.2,Cr
+TRD00190,2026-06-28,Derivatives - Swaps,Rates,INR,261458.29,Cr
+TRD00191,2026-07-14,Fixed Income,Cash Equities,INR,7734325.54,Cr
+TRD00193,2026-07-04,Bank Loans - Distressed,Cash Equities,USD,2034060.27,Cr
+TRD00194,2026-07-07,Bank Loans - Distressed,Loan Servicing,INR,5013025.92,Dr
+TRD00195,2026-07-08,Derivatives - Swaps,Cash Equities,INR,5252261.21,Cr
+TRD00196,2026-06-26,Derivatives - Swaps,Loan Servicing,EUR,3796587.08,Dr
+TRD00197,2026-07-08,Equities,Loan Servicing,GBP,561648.25,Cr
+TRD00198,2026-07-01,Equities,Credit Trading,USD,5650395.84,Dr
+TRD00199,2026-06-26,Derivatives - Options,Loan Servicing,EUR,8405536.64,Dr
+TRD00201,2026-07-05,Derivatives - Options,Rates,USD,2392972.45,Dr
+TRD00202,2026-06-29,Bank Loans - Trade Claims,Loan Servicing,EUR,978877.64,Dr
+TRD00203,2026-06-29,Equities,Loan Servicing,EUR,5025807.19,Dr
+TRD00204,2026-06-30,Bank Loans - Par,Cash Equities,EUR,6317517.58,Dr
+TRD00205,2026-07-18,Equities,Credit Trading,INR,6624243.98,Dr
+TRD00206,2026-07-09,Bank Loans - Trade Claims,Rates,USD,6195203.33,Cr
+TRD00207,2026-07-09,Derivatives - Swaps,Cash Equities,USD,8488058.08,Cr
+TRD00208,2026-07-08,Derivatives - Swaps,Cash Equities,INR,6095715.98,Cr
+TRD00209,2026-06-27,Equities,Loan Servicing,EUR,605014.87,Cr
+TRD00210,2026-07-14,Derivatives - Swaps,Structured Products,GBP,3268642.17,Cr
+TRD00211,2026-07-09,Bank Loans - Trade Claims,Structured Products,INR,888058.0,Dr
+TRD00212,2026-07-15,Derivatives - Swaps,Structured Products,EUR,3684091.01,Dr
+TRD00213,2026-07-08,Bank Loans - Par,Credit Trading,INR,3565112.54,Dr
+TRD00214,2026-07-05,Bank Loans - Distressed,Loan Servicing,GBP,3212843.65,Dr
+TRD00215,2026-07-16,Bank Loans - Distressed,Cash Equities,USD,7078472.46,Dr
+TRD00216,2026-07-08,Equities,Loan Servicing,EUR,4751332.72,Cr
+TRD00217,2026-07-16,Equities,Credit Trading,GBP,7431982.3,Cr
+TRD00218,2026-07-18,Equities,Loan Servicing,GBP,3021410.27,Dr
+TRD00219,2026-06-29,Derivatives - Swaps,Credit Trading,EUR,7209472.47,Cr
+TRD00220,2026-07-12,Bank Loans - Par,Cash Equities,GBP,4901145.04,Cr
+TRD00221,2026-07-12,Derivatives - Options,Structured Products,USD,5196007.04,Cr
+TRD00222,2026-06-25,Fixed Income,Loan Servicing,GBP,7836992.05,Cr
+TRD00223,2026-06-25,Fixed Income,Rates,INR,637996.81,Dr
+TRD00224,2026-06-27,Derivatives - Swaps,Structured Products,EUR,3228842.73,Cr
+TRD00225,2026-07-07,Fixed Income,Loan Servicing,GBP,6147485.93,Dr
+TRD00226,2026-06-26,Fixed Income,Rates,USD,5745035.6,Cr
+TRD00227,2026-07-09,Derivatives - Swaps,Credit Trading,INR,5179792.26,Cr
+TRD00228,2026-07-03,Fixed Income,Structured Products,USD,2966710.63,Dr
+TRD00229,2026-07-04,Derivatives - Swaps,Structured Products,INR,4502593.21,Cr
+TRD00230,2026-06-26,Fixed Income,Credit Trading,USD,114955.88,Cr
+TRD00231,2026-07-01,Derivatives - Options,Rates,GBP,2495828.26,Dr
+TRD00233,2026-07-11,Bank Loans - Trade Claims,Loan Servicing,USD,3405251.42,Dr
+TRD00234,2026-07-08,Equities,Credit Trading,USD,7334829.62,Cr
+TRD00235,2026-07-13,Bank Loans - Distressed,Credit Trading,GBP,1023215.0,Dr
+TRD00236,2026-07-05,Fixed Income,Structured Products,INR,7080618.97,Cr
+TRD00237,2026-06-27,Bank Loans - Distressed,Cash Equities,EUR,3731466.65,Cr
+TRD00238,2026-07-11,Equities,Credit Trading,GBP,6352050.78,Dr
+TRD00239,2026-07-05,Derivatives - Options,Rates,USD,4363583.75,Dr
+TRD00240,2026-07-11,Bank Loans - Trade Claims,Rates,GBP,3016792.76,Dr
+TRD00241,2026-07-02,Equities,Rates,GBP,1716946.73,Dr
+TRD00242,2026-07-19,Derivatives - Options,Cash Equities,EUR,8088418.59,Cr
+TRD00243,2026-07-09,Derivatives - Options,Structured Products,INR,5805577.89,Cr
+TRD00244,2026-07-17,Bank Loans - Par,Rates,INR,627018.88,Cr
+TRD00245,2026-07-15,Bank Loans - Par,Loan Servicing,USD,3023911.78,Dr
+TRD00246,2026-07-04,Bank Loans - Distressed,Credit Trading,USD,530720.93,Cr
+TRD00247,2026-06-27,Derivatives - Swaps,Cash Equities,INR,3959913.52,Cr
+TRD00248,2026-07-09,Derivatives - Options,Structured Products,EUR,2766901.15,Cr
+TRD00250,2026-07-17,Equities,Structured Products,EUR,380750.97,Cr
+TRD00251,2026-07-09,Bank Loans - Trade Claims,Structured Products,EUR,3124937.76,Cr
+TRD00252,2026-07-07,Bank Loans - Distressed,Loan Servicing,USD,6718967.57,Cr
+TRD00253,2026-06-27,Bank Loans - Par,Cash Equities,INR,2451041.93,Cr
+TRD00254,2026-07-05,Equities,Structured Products,EUR,7796507.55,Cr
+TRD00255,2026-07-15,Derivatives - Swaps,Credit Trading,EUR,5078098.38,Dr
+TRD00256,2026-07-04,Bank Loans - Trade Claims,Credit Trading,GBP,6921411.42,Dr
+TRD00257,2026-07-15,Derivatives - Swaps,Credit Trading,GBP,204048.04,Cr
+TRD00258,2026-06-30,Fixed Income,Loan Servicing,INR,1672444.22,Dr
+TRD00259,2026-06-29,Equities,Loan Servicing,USD,4339978.07,Dr
+TRD00260,2026-07-16,Bank Loans - Par,Structured Products,EUR,5096732.43,Dr

@@ -1,0 +1,536 @@
+{
+  "as_of": "2026-07-20",
+  "kpi": {
+    "total_trades": 260,
+    "matched_trades": 222,
+    "match_rate_pct": 85.4,
+    "open_breaks": 38,
+    "notional_at_risk": 112398267.25,
+    "high_severity_breaks": 20
+  },
+  "by_type": {
+    "Missing in Source Factory": {
+      "count": 9,
+      "notional": 26857492.92
+    },
+    "Missing in Risk Book": {
+      "count": 8,
+      "notional": 21322459.95
+    },
+    "Amount Mismatch": {
+      "count": 5,
+      "notional": 487184.51
+    },
+    "Date Mismatch": {
+      "count": 8,
+      "notional": 33991758.87
+    },
+    "Dr/Cr Flip": {
+      "count": 8,
+      "notional": 29739371.0
+    }
+  },
+  "by_asset_class": {
+    "Derivatives - Options": {
+      "count": 8,
+      "notional": 19936087.71
+    },
+    "Bank Loans - Trade Claims": {
+      "count": 4,
+      "notional": 15864316.72
+    },
+    "Bank Loans - Par": {
+      "count": 6,
+      "notional": 14610783.03
+    },
+    "Fixed Income": {
+      "count": 3,
+      "notional": 7146549.37
+    },
+    "Derivatives - Swaps": {
+      "count": 6,
+      "notional": 18853818.07
+    },
+    "Equities": {
+      "count": 6,
+      "notional": 20902554.26
+    },
+    "Bank Loans - Distressed": {
+      "count": 5,
+      "notional": 15084158.09
+    }
+  },
+  "by_aging": {
+    "10+ days": {
+      "count": 23,
+      "notional": 64639595.2
+    },
+    "6-10 days": {
+      "count": 7,
+      "notional": 25391626.13
+    },
+    "3-5 days": {
+      "count": 5,
+      "notional": 8577388.93
+    },
+    "0-2 days": {
+      "count": 3,
+      "notional": 13789656.99
+    }
+  },
+  "by_severity": {
+    "Medium": {
+      "count": 13,
+      "notional": 27299914.5
+    },
+    "High": {
+      "count": 20,
+      "notional": 83048794.35
+    },
+    "Low": {
+      "count": 5,
+      "notional": 2049558.4
+    }
+  },
+  "breaks": [
+    {
+      "trade_id": "TRD00023",
+      "asset_class": "Bank Loans - Distressed",
+      "desk": "Cash Equities",
+      "break_type": "Dr/Cr Flip",
+      "notional": 8262454.44,
+      "trade_date": "2026-06-30",
+      "age_days": 20,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: Dr vs Factory: Cr"
+    },
+    {
+      "trade_id": "TRD00060",
+      "asset_class": "Equities",
+      "desk": "Cash Equities",
+      "break_type": "Date Mismatch",
+      "notional": 8035680.43,
+      "trade_date": "2026-07-12",
+      "age_days": 8,
+      "aging_bucket": "6-10 days",
+      "severity": "High",
+      "detail": "Risk Book: 2026-07-12 vs Factory: 2026-07-14"
+    },
+    {
+      "trade_id": "TRD00225",
+      "asset_class": "Fixed Income",
+      "desk": "Loan Servicing",
+      "break_type": "Date Mismatch",
+      "notional": 6147485.93,
+      "trade_date": "2026-07-05",
+      "age_days": 15,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: 2026-07-05 vs Factory: 2026-07-07"
+    },
+    {
+      "trade_id": "TRD00108",
+      "asset_class": "Derivatives - Swaps",
+      "desk": "Rates",
+      "break_type": "Dr/Cr Flip",
+      "notional": 5053226.93,
+      "trade_date": "2026-07-07",
+      "age_days": 13,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: Dr vs Factory: Cr"
+    },
+    {
+      "trade_id": "TRD00098",
+      "asset_class": "Bank Loans - Trade Claims",
+      "desk": "Cash Equities",
+      "break_type": "Missing in Risk Book",
+      "notional": 5051493.95,
+      "trade_date": "2026-07-14",
+      "age_days": 6,
+      "aging_bucket": "6-10 days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00200",
+      "asset_class": "Derivatives - Options",
+      "desk": "Structured Products",
+      "break_type": "Missing in Source Factory",
+      "notional": 5004937.06,
+      "trade_date": "2026-06-27",
+      "age_days": 23,
+      "aging_bucket": "10+ days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00095",
+      "asset_class": "Derivatives - Options",
+      "desk": "Credit Trading",
+      "break_type": "Date Mismatch",
+      "notional": 4597963.8,
+      "trade_date": "2026-07-04",
+      "age_days": 16,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: 2026-07-04 vs Factory: 2026-07-06"
+    },
+    {
+      "trade_id": "TRD00073",
+      "asset_class": "Equities",
+      "desk": "Credit Trading",
+      "break_type": "Date Mismatch",
+      "notional": 4443326.95,
+      "trade_date": "2026-07-03",
+      "age_days": 17,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: 2026-07-03 vs Factory: 2026-07-06"
+    },
+    {
+      "trade_id": "TRD00113",
+      "asset_class": "Derivatives - Options",
+      "desk": "Structured Products",
+      "break_type": "Missing in Risk Book",
+      "notional": 3978183.37,
+      "trade_date": "2026-07-14",
+      "age_days": 6,
+      "aging_bucket": "6-10 days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00247",
+      "asset_class": "Derivatives - Swaps",
+      "desk": "Cash Equities",
+      "break_type": "Dr/Cr Flip",
+      "notional": 3959913.52,
+      "trade_date": "2026-06-27",
+      "age_days": 23,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: Dr vs Factory: Cr"
+    },
+    {
+      "trade_id": "TRD00061",
+      "asset_class": "Equities",
+      "desk": "Loan Servicing",
+      "break_type": "Dr/Cr Flip",
+      "notional": 3681697.72,
+      "trade_date": "2026-07-12",
+      "age_days": 8,
+      "aging_bucket": "6-10 days",
+      "severity": "High",
+      "detail": "Risk Book: Dr vs Factory: Cr"
+    },
+    {
+      "trade_id": "TRD00121",
+      "asset_class": "Bank Loans - Trade Claims",
+      "desk": "Structured Products",
+      "break_type": "Dr/Cr Flip",
+      "notional": 3645507.22,
+      "trade_date": "2026-07-10",
+      "age_days": 10,
+      "aging_bucket": "6-10 days",
+      "severity": "High",
+      "detail": "Risk Book: Cr vs Factory: Dr"
+    },
+    {
+      "trade_id": "TRD00093",
+      "asset_class": "Equities",
+      "desk": "Rates",
+      "break_type": "Missing in Risk Book",
+      "notional": 3341079.07,
+      "trade_date": "2026-07-08",
+      "age_days": 12,
+      "aging_bucket": "10+ days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00214",
+      "asset_class": "Bank Loans - Distressed",
+      "desk": "Loan Servicing",
+      "break_type": "Missing in Risk Book",
+      "notional": 3212843.65,
+      "trade_date": "2026-07-05",
+      "age_days": 15,
+      "aging_bucket": "10+ days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00147",
+      "asset_class": "Bank Loans - Par",
+      "desk": "Cash Equities",
+      "break_type": "Missing in Source Factory",
+      "notional": 2836840.96,
+      "trade_date": "2026-07-05",
+      "age_days": 15,
+      "aging_bucket": "10+ days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00136",
+      "asset_class": "Derivatives - Swaps",
+      "desk": "Structured Products",
+      "break_type": "Date Mismatch",
+      "notional": 2511140.99,
+      "trade_date": "2026-07-09",
+      "age_days": 11,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: 2026-07-09 vs Factory: 2026-07-11"
+    },
+    {
+      "trade_id": "TRD00253",
+      "asset_class": "Bank Loans - Par",
+      "desk": "Cash Equities",
+      "break_type": "Dr/Cr Flip",
+      "notional": 2451041.93,
+      "trade_date": "2026-06-27",
+      "age_days": 23,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: Dr vs Factory: Cr"
+    },
+    {
+      "trade_id": "TRD00114",
+      "asset_class": "Derivatives - Options",
+      "desk": "Rates",
+      "break_type": "Missing in Risk Book",
+      "notional": 2406943.71,
+      "trade_date": "2026-07-05",
+      "age_days": 15,
+      "aging_bucket": "10+ days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00201",
+      "asset_class": "Derivatives - Options",
+      "desk": "Rates",
+      "break_type": "Missing in Risk Book",
+      "notional": 2392972.45,
+      "trade_date": "2026-07-05",
+      "age_days": 15,
+      "aging_bucket": "10+ days",
+      "severity": "High"
+    },
+    {
+      "trade_id": "TRD00193",
+      "asset_class": "Bank Loans - Distressed",
+      "desk": "Cash Equities",
+      "break_type": "Dr/Cr Flip",
+      "notional": 2034060.27,
+      "trade_date": "2026-07-04",
+      "age_days": 16,
+      "aging_bucket": "10+ days",
+      "severity": "High",
+      "detail": "Risk Book: Dr vs Factory: Cr"
+    },
+    {
+      "trade_id": "TRD00185",
+      "asset_class": "Bank Loans - Trade Claims",
+      "desk": "Loan Servicing",
+      "break_type": "Date Mismatch",
+      "notional": 7067493.64,
+      "trade_date": "2026-07-20",
+      "age_days": 0,
+      "aging_bucket": "0-2 days",
+      "severity": "Medium",
+      "detail": "Risk Book: 2026-07-20 vs Factory: 2026-07-22"
+    },
+    {
+      "trade_id": "TRD00084",
+      "asset_class": "Derivatives - Swaps",
+      "desk": "Cash Equities",
+      "break_type": "Missing in Source Factory",
+      "notional": 6627652.44,
+      "trade_date": "2026-07-15",
+      "age_days": 5,
+      "aging_bucket": "3-5 days",
+      "severity": "Medium"
+    },
+    {
+      "trade_id": "TRD00106",
+      "asset_class": "Bank Loans - Par",
+      "desk": "Rates",
+      "break_type": "Missing in Source Factory",
+      "notional": 6622341.44,
+      "trade_date": "2026-07-19",
+      "age_days": 1,
+      "aging_bucket": "0-2 days",
+      "severity": "Medium"
+    },
+    {
+      "trade_id": "TRD00062",
+      "asset_class": "Bank Loans - Par",
+      "desk": "Cash Equities",
+      "break_type": "Missing in Source Factory",
+      "notional": 1825146.75,
+      "trade_date": "2026-07-04",
+      "age_days": 16,
+      "aging_bucket": "10+ days",
+      "severity": "Medium"
+    },
+    {
+      "trade_id": "TRD00042",
+      "asset_class": "Derivatives - Options",
+      "desk": "Credit Trading",
+      "break_type": "Missing in Source Factory",
+      "notional": 1441183.68,
+      "trade_date": "2026-07-01",
+      "age_days": 19,
+      "aging_bucket": "10+ days",
+      "severity": "Medium"
+    },
+    {
+      "trade_id": "TRD00232",
+      "asset_class": "Bank Loans - Distressed",
+      "desk": "Credit Trading",
+      "break_type": "Missing in Source Factory",
+      "notional": 1141619.18,
+      "trade_date": "2026-06-25",
+      "age_days": 25,
+      "aging_bucket": "10+ days",
+      "severity": "Medium"
+    },
+    {
+      "trade_id": "TRD00249",
+      "asset_class": "Fixed Income",
+      "desk": "Cash Equities",
+      "break_type": "Missing in Source Factory",
+      "notional": 924590.86,
+      "trade_date": "2026-07-11",
+      "age_days": 9,
+      "aging_bucket": "6-10 days",
+      "severity": "Medium"
+    },
+    {
+      "trade_id": "TRD00137",
+      "asset_class": "Derivatives - Swaps",
+      "desk": "Loan Servicing",
+      "break_type": "Dr/Cr Flip",
+      "notional": 651468.97,
+      "trade_date": "2026-07-04",
+      "age_days": 16,
+      "aging_bucket": "10+ days",
+      "severity": "Medium",
+      "detail": "Risk Book: Dr vs Factory: Cr"
+    },
+    {
+      "trade_id": "TRD00197",
+      "asset_class": "Equities",
+      "desk": "Loan Servicing",
+      "break_type": "Date Mismatch",
+      "notional": 561648.25,
+      "trade_date": "2026-07-06",
+      "age_days": 14,
+      "aging_bucket": "10+ days",
+      "severity": "Medium",
+      "detail": "Risk Book: 2026-07-06 vs Factory: 2026-07-08"
+    },
+    {
+      "trade_id": "TRD00129",
+      "asset_class": "Bank Loans - Par",
+      "desk": "Credit Trading",
+      "break_type": "Amount Mismatch",
+      "notional": 248393.07,
+      "trade_date": "2026-06-26",
+      "age_days": 24,
+      "aging_bucket": "10+ days",
+      "severity": "Medium",
+      "detail": "Risk Book: 6,996,877.20 vs Factory: 7,245,270.27"
+    },
+    {
+      "trade_id": "TRD00115",
+      "asset_class": "Derivatives - Options",
+      "desk": "Credit Trading",
+      "break_type": "Amount Mismatch",
+      "notional": 98317.24,
+      "trade_date": "2026-07-02",
+      "age_days": 18,
+      "aging_bucket": "10+ days",
+      "severity": "Medium",
+      "detail": "Risk Book: 2,892,551.44 vs Factory: 2,990,868.68"
+    },
+    {
+      "trade_id": "TRD00157",
+      "asset_class": "Fixed Income",
+      "desk": "Credit Trading",
+      "break_type": "Amount Mismatch",
+      "notional": 74472.58,
+      "trade_date": "2026-07-10",
+      "age_days": 10,
+      "aging_bucket": "6-10 days",
+      "severity": "Medium",
+      "detail": "Risk Book: 3,291,301.81 vs Factory: 3,365,774.39"
+    },
+    {
+      "trade_id": "TRD00085",
+      "asset_class": "Derivatives - Options",
+      "desk": "Structured Products",
+      "break_type": "Amount Mismatch",
+      "notional": 15586.4,
+      "trade_date": "2026-06-30",
+      "age_days": 20,
+      "aging_bucket": "10+ days",
+      "severity": "Medium",
+      "detail": "Risk Book: 474,345.35 vs Factory: 489,931.75"
+    },
+    {
+      "trade_id": "TRD00080",
+      "asset_class": "Equities",
+      "desk": "Loan Servicing",
+      "break_type": "Missing in Risk Book",
+      "notional": 839121.84,
+      "trade_date": "2026-07-16",
+      "age_days": 4,
+      "aging_bucket": "3-5 days",
+      "severity": "Low"
+    },
+    {
+      "trade_id": "TRD00244",
+      "asset_class": "Bank Loans - Par",
+      "desk": "Rates",
+      "break_type": "Date Mismatch",
+      "notional": 627018.88,
+      "trade_date": "2026-07-15",
+      "age_days": 5,
+      "aging_bucket": "3-5 days",
+      "severity": "Low",
+      "detail": "Risk Book: 2026-07-15 vs Factory: 2026-07-17"
+    },
+    {
+      "trade_id": "TRD00192",
+      "asset_class": "Bank Loans - Distressed",
+      "desk": "Cash Equities",
+      "break_type": "Missing in Source Factory",
+      "notional": 433180.55,
+      "trade_date": "2026-07-15",
+      "age_days": 5,
+      "aging_bucket": "3-5 days",
+      "severity": "Low"
+    },
+    {
+      "trade_id": "TRD00094",
+      "asset_class": "Bank Loans - Trade Claims",
+      "desk": "Credit Trading",
+      "break_type": "Missing in Risk Book",
+      "notional": 99821.91,
+      "trade_date": "2026-07-19",
+      "age_days": 1,
+      "aging_bucket": "0-2 days",
+      "severity": "Low"
+    },
+    {
+      "trade_id": "TRD00050",
+      "asset_class": "Derivatives - Swaps",
+      "desk": "Loan Servicing",
+      "break_type": "Amount Mismatch",
+      "notional": 50415.22,
+      "trade_date": "2026-07-16",
+      "age_days": 4,
+      "aging_bucket": "3-5 days",
+      "severity": "Low",
+      "detail": "Risk Book: 2,721,697.31 vs Factory: 2,772,112.53"
+    }
+  ]
+}

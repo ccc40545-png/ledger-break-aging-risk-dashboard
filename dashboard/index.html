@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ledger Break Aging &amp; Risk Dashboard</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg: #0b1220;
+    --panel: #121b2e;
+    --panel-2: #161f36;
+    --line: #24304a;
+    --text: #e7ecf5;
+    --muted: #8b98b5;
+    --accent: #4fd1c5;
+    --accent-2: #f2b134;
+    --high: #ef5b5b;
+    --med: #f2b134;
+    --low: #4fd1c5;
+    --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    padding: 28px 32px 60px;
+  }
+  .eyebrow{
+    font-family:var(--mono); letter-spacing:.14em; text-transform:uppercase;
+    color:var(--accent); font-size:12px; margin-bottom:6px;
+  }
+  h1{ font-size:24px; margin:0 0 4px; font-weight:650; }
+  .sub{ color:var(--muted); font-size:13.5px; margin-bottom:22px; }
+  .sub b{ color:var(--text); }
+
+  .kpi-row{
+    display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-bottom:24px;
+  }
+  .kpi{
+    background:var(--panel); border:1px solid var(--line); border-radius:10px;
+    padding:16px 18px;
+  }
+  .kpi .label{ color:var(--muted); font-size:11.5px; text-transform:uppercase; letter-spacing:.08em; margin-bottom:8px; }
+  .kpi .value{ font-family:var(--mono); font-size:26px; font-weight:700; }
+  .kpi .value.high{ color:var(--high); }
+  .kpi .value.accent{ color:var(--accent); }
+
+  .grid{
+    display:grid; grid-template-columns: 1.15fr 1fr; gap:16px; margin-bottom:16px;
+  }
+  .panel{
+    background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px 20px;
+  }
+  .panel h2{ font-size:13.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 0 14px; font-weight:600;}
+  .chart-wrap{ height:230px; }
+
+  table{ width:100%; border-collapse:collapse; font-size:13px; }
+  th{ text-align:left; color:var(--muted); font-weight:600; font-size:11px; text-transform:uppercase;
+      letter-spacing:.05em; padding:8px 10px; border-bottom:1px solid var(--line); }
+  td{ padding:9px 10px; border-bottom:1px solid var(--line); font-family:var(--mono); font-size:12.5px; }
+  tr:hover td{ background:var(--panel-2); }
+  .badge{ display:inline-block; padding:2px 9px; border-radius:20px; font-size:11px; font-weight:700; font-family:var(--mono);}
+  .badge.High{ background:rgba(239,91,91,.15); color:var(--high); border:1px solid rgba(239,91,91,.4);}
+  .badge.Medium{ background:rgba(242,177,52,.15); color:var(--med); border:1px solid rgba(242,177,52,.4);}
+  .badge.Low{ background:rgba(79,209,197,.15); color:var(--low); border:1px solid rgba(79,209,197,.4);}
+  .foot{ margin-top:26px; color:var(--muted); font-size:11.5px; font-family:var(--mono); border-top:1px solid var(--line); padding-top:14px;}
+  .full{ grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+
+  <div class="eyebrow">Controllers · Ledger Validation</div>
+  <h1>Ledger Break Aging &amp; Risk Dashboard</h1>
+  <div class="sub">Risk Booking System vs. Source Factory reconciliation &nbsp;·&nbsp; as of <b id="asof"></b></div>
+
+  <div class="kpi-row">
+    <div class="kpi"><div class="label">Total Trades</div><div class="value" id="kpi-total">–</div></div>
+    <div class="kpi"><div class="label">Match Rate</div><div class="value accent" id="kpi-match">–</div></div>
+    <div class="kpi"><div class="label">Open Breaks</div><div class="value" id="kpi-breaks">–</div></div>
+    <div class="kpi"><div class="label">Notional at Risk</div><div class="value" id="kpi-notional">–</div></div>
+    <div class="kpi"><div class="label">High Severity</div><div class="value high" id="kpi-high">–</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <h2>Notional at Risk by Asset Class</h2>
+      <div class="chart-wrap"><canvas id="chartAssetClass"></canvas></div>
+    </div>
+    <div class="panel">
+      <h2>Break Count by Aging Bucket</h2>
+      <div class="chart-wrap"><canvas id="chartAging"></canvas></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <h2>Breaks by Type</h2>
+      <div class="chart-wrap"><canvas id="chartType"></canvas></div>
+    </div>
+    <div class="panel">
+      <h2>Breaks by Severity</h2>
+      <div class="chart-wrap"><canvas id="chartSeverity"></canvas></div>
+    </div>
+  </div>
+
+  <div class="panel full">
+    <h2>Open Break Queue — Top 15 by Severity &amp; Notional</h2>
+    <table>
+      <thead>
+        <tr><th>Trade ID</th><th>Asset Class</th><th>Desk</th><th>Break Type</th><th>Age</th><th>Severity</th><th>Notional</th></tr>
+      </thead>
+      <tbody id="breakTable"></tbody>
+    </table>
+  </div>
+
+  <div class="foot">Data: synthetic sample (250+ trades, ~15% injected breaks) generated for portfolio demonstration purposes · reconciliation logic in scripts/reconcile.py &amp; sql/02_reconciliation_queries.sql</div>
+
+<script src="data.js"></script>
+<script>
+const d = RECON_DATA;
+const fmt$ = n => '$' + Math.round(n).toLocaleString('en-US');
+
+document.getElementById('asof').textContent = d.as_of;
+document.getElementById('kpi-total').textContent = d.kpi.total_trades;
+document.getElementById('kpi-match').textContent = d.kpi.match_rate_pct + '%';
+document.getElementById('kpi-breaks').textContent = d.kpi.open_breaks;
+document.getElementById('kpi-notional').textContent = fmt$(d.kpi.notional_at_risk);
+document.getElementById('kpi-high').textContent = d.kpi.high_severity_breaks;
+
+const gridColor = '#24304a';
+const textColor = '#8b98b5';
+Chart.defaults.color = textColor;
+Chart.defaults.font.family = "'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+
+// Asset class chart
+const acLabels = Object.keys(d.by_asset_class);
+const acValues = acLabels.map(k => d.by_asset_class[k].notional);
+new Chart(document.getElementById('chartAssetClass'), {
+  type: 'bar',
+  data: { labels: acLabels, datasets: [{ data: acValues, backgroundColor: '#4fd1c5', borderRadius: 4 }] },
+  options: {
+    plugins:{legend:{display:false}},
+    scales:{
+      x:{ grid:{display:false}, ticks:{font:{size:10}, maxRotation:35, minRotation:35} },
+      y:{ grid:{color:gridColor}, ticks:{callback:v=>'$'+(v/1e6).toFixed(1)+'M'} }
+    }
+  }
+});
+
+// Aging chart
+const order = ["0-2 days","3-5 days","6-10 days","10+ days"];
+const agingLabels = order.filter(k => d.by_aging[k]);
+const agingValues = agingLabels.map(k => d.by_aging[k].count);
+new Chart(document.getElementById('chartAging'), {
+  type: 'bar',
+  data: { labels: agingLabels, datasets: [{ data: agingValues, backgroundColor: ['#4fd1c5','#f2b134','#f2884f','#ef5b5b'], borderRadius: 4 }] },
+  options: { plugins:{legend:{display:false}}, scales:{ x:{grid:{display:false}}, y:{grid:{color:gridColor}, ticks:{stepSize:2}} } }
+});
+
+// Type donut
+const typeLabels = Object.keys(d.by_type);
+const typeValues = typeLabels.map(k => d.by_type[k].count);
+new Chart(document.getElementById('chartType'), {
+  type: 'doughnut',
+  data: { labels: typeLabels, datasets: [{ data: typeValues, backgroundColor: ['#4fd1c5','#f2b134','#ef5b5b','#7c9cf2','#c77cf2'] }] },
+  options: { plugins:{legend:{position:'right', labels:{boxWidth:10, font:{size:11}}}} }
+});
+
+// Severity chart
+const sevLabels = ['High','Medium','Low'].filter(k => d.by_severity[k]);
+const sevValues = sevLabels.map(k => d.by_severity[k].notional);
+new Chart(document.getElementById('chartSeverity'), {
+  type: 'bar',
+  data: { labels: sevLabels, datasets: [{ data: sevValues, backgroundColor: sevLabels.map(k => ({High:'#ef5b5b',Medium:'#f2b134',Low:'#4fd1c5'}[k])), borderRadius: 4 }] },
+  options: { indexAxis:'y', plugins:{legend:{display:false}}, scales:{ x:{grid:{color:gridColor}, ticks:{callback:v=>'$'+(v/1e6).toFixed(1)+'M'}}, y:{grid:{display:false}} } }
+});
+
+// Table
+const tbody = document.getElementById('breakTable');
+d.breaks.slice(0, 15).forEach(b => {
+  const tr = document.createElement('tr');
+  tr.innerHTML = `<td>${b.trade_id}</td><td>${b.asset_class}</td><td>${b.desk}</td><td>${b.break_type}</td>
+    <td>${b.age_days}d</td><td><span class="badge ${b.severity}">${b.severity}</span></td><td>${fmt$(b.notional)}</td>`;
+  tbody.appendChild(tr);
+});
+</script>
+</body>
+</html>

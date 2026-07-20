@@ -1,0 +1,9 @@
+# Answer key used only for internal validation of the reconciliation logic
+data/_injected_breaks_answer_key.csv
+
+# OS / editor junk
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
